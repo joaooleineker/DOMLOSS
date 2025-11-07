@@ -1,0 +1,16 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Primeiro Post",
+      "content": "Conteúdo do primeiro post"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "text": "Primeiro comentário"
+    }
+  ]
+}
